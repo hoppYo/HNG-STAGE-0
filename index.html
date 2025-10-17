@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card - Accessible Component</title>
+    <link rel="stylesheet" href="page.css" />
+  </head>
+  <body>
+    <article class="profile-card" data-testid="test-profile-card">
+      <div class="card-content">
+        <aside class="avatar-section">
+          <figure class="avatar-figure">
+            <img
+              src="https://avatars.githubusercontent.com/u/166567292?v=4"
+              alt="Profile picture of AWOYINKA OPEYEMI"
+              class="avatar-img"
+              data-testid="test-user-avatar"
+            />
+          </figure>
+          <div class="avatar-controls">
+            <div class="avatar-url-input">
+              <input
+                type="url"
+                id="avatarUrlInput"
+                placeholder="Enter image URL"
+                aria-label="Avatar image URL"
+              />
+              <button
+                type="button"
+                id="setAvatarUrlBtn"
+                class="btn-set-url"
+                aria-label="Set avatar from URL"
+              >
+                Set URL
+              </button>
+            </div>
+            <label for="avatarFileInput" class="btn-upload">
+              Upload Image
+              <input
+                type="file"
+                id="avatarFileInput"
+                accept="image/*"
+                aria-label="Upload avatar image"
+                hidden
+              />
+            </label>
+          </div>
+
+          <div
+            class="time-badge"
+            data-testid="test-user-time"
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            Loading...
+          </div>
+        </aside>
+        <div class="info-section">
+          <header class="profile-header">
+            <h2 class="profile-name" data-testid="test-user-name">
+              AWOYINKA OPEYEMI
+            </h2>
+            <p class="profile-bio" data-testid="test-user-bio">
+              I’m Awoyinka Opeyemi, a frontend developer passionate about
+              building accessible, user-friendly web experiences using HTML,
+              CSS, JavaScript, React, and TypeScript, with expertise in Tailwind
+              CSS, and component-based development dedicated to writing clean,
+              efficient code, solving complex problems through thoughtful
+              design, and continuously growing by exploring new technologies and
+              contributing to open-source projects.
+            </p>
+          </header>
+          <nav class="social-nav" aria-label="Social media links">
+            <h3>Connect With Me</h3>
+            <ul class="social-list" data-testid="test-user-social-links">
+              <li>
+                <a
+                  href="https://x.com/hoppyd1st"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  data-testid="test-user-social-twitter"
+                >
+                  Twitter
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/hoppYo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  data-testid="test-user-social-github"
+                >
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  data-testid="test-user-social-linkedin"
+                >
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/hoppythe1st/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  data-testid="test-user-social-instagram"
+                >
+                  Instagram
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <div class="lists-container">
+            <section class="list-section" aria-labelledby="hobbies-heading">
+              <h3 id="hobbies-heading">Hobbies & Interests</h3>
+              <ul class="content-list" data-testid="test-user-hobbies">
+                <li>Staying indoor most of the time</li>
+                <li>Watching movies and TV shows</li>
+                <li>Playing Football and Cycling</li>
+                <li>Listening to stoic podcasts</li>
+                <li>Playing drums</li>
+                <li>Exploring new tech and coding</li>
+              </ul>
+            </section>
+
+            <section class="list-section" aria-labelledby="dislikes-heading">
+              <h3 id="dislikes-heading">Dislikes</h3>
+              <ul class="content-list" data-testid="test-user-dislikes">
+                <li>Unnecessary meetings</li>
+                <li>Traffic jams</li>
+                <li>Slow internet connections</li>
+                <li>Pretense</li>
+                <li>Cold cooked food</li>
+                <li>Loud chewing sounds</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <script src="page.js"></script>
+  </body>
+</html>
