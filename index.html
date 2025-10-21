@@ -3,10 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Profile Card - Accessible Component</title>
+    <title>Profile Card - Awoyinka Opeyemi</title>
     <link rel="stylesheet" href="page.css" />
   </head>
   <body>
+    <nav class="main-nav" aria-label="Main navigation">
+      <div class="nav-container">
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+        </button>
+        <a href="index.html" class="nav-logo">AWOYINKA OPEYEMI</a>
+        <ul class="nav-menu" id="navMenu">
+          <li>
+            <a href="index.html" class="nav-link active" aria-current="page"
+              >Home</a
+            >
+          </li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
     <article class="profile-card" data-testid="test-profile-card">
       <div class="card-content">
         <aside class="avatar-section">
